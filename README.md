@@ -13,6 +13,11 @@
 
 > **Note:** Intended for offline/local play and regions with limited connectivity or access. Do not use official Microsoft/Mojang accounts on modified clients or join official servers in violation of Minecraft's Terms of Service.
 
+## Upstream Sync Status
+
+- **Upstream Base:** PrismLauncher `develop` (post-`11.1.1`)
+- **Upstream Commit:** `19b7e82232d4993633a6075bd77506efec4cf298` (`Instance dir warnings: change buttons to match text, set icon, simpler text (PrismLauncher#6595)`, Dec 2, 2026)
+
 ## Downloads
 
 Prebuilt binaries for Linux, Windows, and macOS are published on the [Releases Page](https://github.com/SushantKhatriDev/PrismLauncher-offline-mode/releases).
@@ -32,4 +37,4 @@ If you distribute custom builds, check `CMakeLists.txt` regarding upstream API k
 ## License [![License](https://img.shields.io/github/license/PrismLauncher/PrismLauncher?label=License&logo=gnu&color=C4282D)](LICENSE)
 
 - All launcher code is licensed under **GPL-3.0-only** ([LICENSE](LICENSE)).
-- The logo and related visual assets are licensed under **CC BY-SA 4.0**.
+The logo and related visual assets are licensed under **CC BY-SA 4.0**.
