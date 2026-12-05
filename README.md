@@ -18,6 +18,12 @@
 - **Upstream Base:** PrismLauncher `develop` (post-`11.1.1`)
 - **Upstream Commit:** `19b7e82232d4993633a6075bd77506efec4cf298` (`Instance dir warnings: change buttons to match text, set icon, simpler text (PrismLauncher#6595)`, Dec 2, 2026)
 
+## Fork Changes & Updater Configuration
+
+- **In-App Updater Repository (`CMakeLists.txt`):** `Launcher_UPDATER_GITHUB_REPO` is set to `https://github.com/SushantKhatriDev/PrismLauncher-offline-mode` so Linux and Windows builds check releases from this fork rather than upstream `PrismLauncher/PrismLauncher` (paired with `Launcher_BUILD_ARTIFACT` populated via `CMakePresets.json` and `ARTIFACT_NAME` in CI).
+- **Bug Tracker URL (`CMakeLists.txt`):** `Launcher_BUG_TRACKER_URL` points to `https://github.com/SushantKhatriDev/PrismLauncher-offline-mode/issues`.
+- **Published Releases (`.github/workflows/release.yml`):** `draft` is set to `false` in the release workflow so tagged releases publish directly instead of remaining hidden as drafts.
+
 ## Downloads
 
 Prebuilt binaries for Linux, Windows, and macOS are published on the [Releases Page](https://github.com/SushantKhatriDev/PrismLauncher-offline-mode/releases).
