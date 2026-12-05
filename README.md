@@ -15,7 +15,7 @@
 
 ## Upstream Sync Status
 
-- **Upstream Base:** PrismLauncher `develop` (post-`11.1.1`)
+- **Upstream Base:** PrismLauncher `12.0.0` (`develop` / `12.0.0`)
 - **Upstream Commit:** `19b7e82232d4993633a6075bd77506efec4cf298` (`Instance dir warnings: change buttons to match text, set icon, simpler text (PrismLauncher#6595)`, Dec 2, 2026)
 
 ## Fork Changes & Updater Configuration
